@@ -4,15 +4,18 @@
   "description": "Description",
   "license": "ISC",
   "author": "Jb Lumawig Masadao",
-  "type": "commonjs",
-  "main": "index.js",
+  "source": "index.html",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "parcel",
+    "build": "parcel build"
   },
   "dependencies": {
+    "@faker-js/faker": "^10.4.0",
+    "animejs": "^4.3.6",
     "bootstrap": "^5.3.8"
   },
   "devDependencies": {
+    "buffer": "^6.0.3",
     "parcel": "^2.16.4"
   }
 }
